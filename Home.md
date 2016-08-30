@@ -10,9 +10,9 @@
 
 1.  From STS, create a new Maven Project
 2.  Configure the new project with these settings:
-    1.  Archetype: Webapp 2.0
-    2.  Group ID: it.polito.ai.ifttt
-    3.  Artifact ID: progetto
+    1.  Archetype: maven-archetype-webapp
+    2.  GroupID: it.polito.ai.ifttt
+    3.  Artifact: progetto
 3.  Add the project to Tomcat Server
 4.  [Clone](github-mac://openRepo/https://github.com/cristiano-c/progetto) or download the [.zip](https://github.com/cristiano-c/progetto/archive/master.zip)
 5.  Copy, paste and replace the GitHub folder content onto the STS project yet created
